@@ -5,5 +5,6 @@ const port = Number.parseInt(process.env.PORT ?? '3001', 10);
 const app = createApp();
 
 app.listen(port, () => {
-  console.log(`FileSure CIN Checker API listening on http://localhost:${port}`);
+  const backendUrl = process.env.BACKEND_URL ?? `port ${port}`;
+  console.log(`FileSure CIN Checker API listening on ${backendUrl}`);
 });

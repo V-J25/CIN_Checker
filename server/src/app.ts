@@ -10,7 +10,8 @@ export function createApp() {
 
   app.use(helmet());
 
-  const allowedOrigin = process.env.CORS_ORIGIN ?? 'http://localhost:5173';
+  const allowedOrigin =
+    process.env.FRONTEND_URL ?? process.env.CORS_ORIGIN ?? 'https://YOUR_FRONTEND_URL';
   app.use(
     cors({
       origin: allowedOrigin.split(',').map((o) => o.trim()),
