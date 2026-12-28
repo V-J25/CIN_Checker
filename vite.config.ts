@@ -8,7 +8,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://YOUR_BACKEND_URL',
+        target: 'https://cin-checker-gt01.onrender.com',
         changeOrigin: true,
       },
     },
