@@ -57,3 +57,318 @@
     background: #ffffff !important;
   }
 }
+
+/* =====================================================================
+   Theme: Black (Sleek Dark Mode)
+   ===================================================================== */
+html[data-theme="black"] body,
+html[data-theme="black"] .bg-\[\#f8fafc\] {
+  background-color: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+
+html[data-theme="black"] header {
+  background-color: rgba(11, 17, 32, 0.9) !important;
+  border-color: #1e293b !important;
+}
+
+html[data-theme="black"] .bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+}
+
+html[data-theme="black"] .bg-white,
+html[data-theme="black"] .bg-white\/90,
+html[data-theme="black"] .bg-white\/85,
+html[data-theme="black"] .bg-white\/95 {
+  background-color: #111827 !important;
+}
+
+html[data-theme="black"] .bg-slate-50,
+html[data-theme="black"] .bg-slate-50\/50,
+html[data-theme="black"] .bg-slate-50\/60,
+html[data-theme="black"] .bg-slate-50\/70,
+html[data-theme="black"] .bg-slate-50\/90,
+html[data-theme="black"] .bg-slate-100,
+html[data-theme="black"] .bg-slate-100\/80,
+html[data-theme="black"] .bg-slate-100\/90 {
+  background-color: #1e293b !important;
+}
+
+html[data-theme="black"] .border-slate-100,
+html[data-theme="black"] .border-slate-200,
+html[data-theme="black"] .border-slate-200\/70,
+html[data-theme="black"] .border-slate-200\/80,
+html[data-theme="black"] .border-slate-200\/90,
+html[data-theme="black"] .border-slate-300,
+html[data-theme="black"] .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html[data-theme="black"] .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #263244 !important;
+}
+
+html[data-theme="black"] .text-slate-900,
+html[data-theme="black"] .text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="black"] .text-slate-700,
+html[data-theme="black"] .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="black"] .text-slate-500,
+html[data-theme="black"] .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="black"] .text-indigo-600,
+html[data-theme="black"] .text-indigo-700 {
+  color: #a5b4fc !important;
+}
+
+html[data-theme="black"] .bg-indigo-50,
+html[data-theme="black"] .bg-indigo-50\/80 {
+  background-color: rgba(79, 70, 229, 0.2) !important;
+  border-color: rgba(129, 140, 248, 0.4) !important;
+}
+
+html[data-theme="black"] .nav-rail,
+html[data-theme="black"] .theme-switcher {
+  background-color: #162033 !important;
+  border-color: #334155 !important;
+}
+
+html[data-theme="black"] .nav-active-bg,
+html[data-theme="black"] .theme-btn-active {
+  background-color: #312e81 !important;
+  --tw-ring-color: rgba(129, 140, 248, 0.55) !important;
+}
+
+html[data-theme="black"] .nav-link-active,
+html[data-theme="black"] .theme-btn-active {
+  color: #e0e7ff !important;
+}
+
+html[data-theme="black"] textarea,
+html[data-theme="black"] input[type="search"],
+html[data-theme="black"] select {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+html[data-theme="black"] .bg-emerald-50,
+html[data-theme="black"] .bg-emerald-50\/70 {
+  background-color: rgba(16, 185, 129, 0.16) !important;
+  border-color: rgba(52, 211, 153, 0.35) !important;
+}
+html[data-theme="black"] .text-emerald-700,
+html[data-theme="black"] .text-emerald-800,
+html[data-theme="black"] .text-emerald-900 {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="black"] .bg-rose-50,
+html[data-theme="black"] .bg-rose-50\/20,
+html[data-theme="black"] .bg-rose-50\/70,
+html[data-theme="black"] .bg-rose-50\/80 {
+  background-color: rgba(244, 63, 94, 0.16) !important;
+  border-color: rgba(251, 113, 133, 0.35) !important;
+}
+html[data-theme="black"] .text-rose-700,
+html[data-theme="black"] .text-rose-800,
+html[data-theme="black"] .text-rose-900 {
+  color: #fda4af !important;
+}
+
+html[data-theme="black"] .bg-amber-50,
+html[data-theme="black"] .bg-amber-50\/60,
+html[data-theme="black"] .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border-color: rgba(251, 191, 36, 0.35) !important;
+}
+html[data-theme="black"] .text-amber-700,
+html[data-theme="black"] .text-amber-800,
+html[data-theme="black"] .text-amber-900 {
+  color: #fcd34d !important;
+}
+
+html[data-theme="black"] .bg-sky-50 {
+  background-color: rgba(14, 165, 233, 0.16) !important;
+}
+html[data-theme="black"] .text-sky-700,
+html[data-theme="black"] .text-sky-800 {
+  color: #7dd3fc !important;
+}
+
+html[data-theme="black"] .bg-violet-50 {
+  background-color: rgba(139, 92, 246, 0.18) !important;
+}
+html[data-theme="black"] .text-violet-700,
+html[data-theme="black"] .text-violet-800 {
+  color: #c4b5fd !important;
+}
+
+/* =====================================================================
+   Theme: Black Polarised (True OLED High-Contrast Mode)
+   ===================================================================== */
+html[data-theme="polarised"] body,
+html[data-theme="polarised"] .bg-\[\#f8fafc\] {
+  background-color: #000000 !important;
+  color: #f8fafc !important;
+}
+
+html[data-theme="polarised"] header {
+  background-color: rgba(0, 0, 0, 0.94) !important;
+  border-color: #27272a !important;
+}
+
+html[data-theme="polarised"] .bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+}
+
+html[data-theme="polarised"] .bg-indigo-100\/60,
+html[data-theme="polarised"] .bg-sky-100\/50 {
+  opacity: 0.2 !important;
+}
+
+html[data-theme="polarised"] .bg-white,
+html[data-theme="polarised"] .bg-white\/90,
+html[data-theme="polarised"] .bg-white\/85,
+html[data-theme="polarised"] .bg-white\/95 {
+  background-color: #070707 !important;
+}
+
+html[data-theme="polarised"] .bg-slate-50,
+html[data-theme="polarised"] .bg-slate-50\/50,
+html[data-theme="polarised"] .bg-slate-50\/60,
+html[data-theme="polarised"] .bg-slate-50\/70,
+html[data-theme="polarised"] .bg-slate-50\/90,
+html[data-theme="polarised"] .bg-slate-100,
+html[data-theme="polarised"] .bg-slate-100\/80,
+html[data-theme="polarised"] .bg-slate-100\/90 {
+  background-color: #111111 !important;
+}
+
+html[data-theme="polarised"] .border-slate-100,
+html[data-theme="polarised"] .border-slate-200,
+html[data-theme="polarised"] .border-slate-200\/70,
+html[data-theme="polarised"] .border-slate-200\/80,
+html[data-theme="polarised"] .border-slate-200\/90,
+html[data-theme="polarised"] .border-slate-300,
+html[data-theme="polarised"] .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html[data-theme="polarised"] .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #2c2c2e !important;
+}
+
+html[data-theme="polarised"] .text-slate-900,
+html[data-theme="polarised"] .text-slate-800 {
+  color: #ffffff !important;
+}
+
+html[data-theme="polarised"] .text-slate-700,
+html[data-theme="polarised"] .text-slate-600 {
+  color: #e4e4e7 !important;
+}
+
+html[data-theme="polarised"] .text-slate-500,
+html[data-theme="polarised"] .text-slate-400 {
+  color: #a1a1aa !important;
+}
+
+html[data-theme="polarised"] .text-indigo-600,
+html[data-theme="polarised"] .text-indigo-700 {
+  color: #38bdf8 !important;
+}
+
+html[data-theme="polarised"] .bg-indigo-50,
+html[data-theme="polarised"] .bg-indigo-50\/80 {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+  border-color: rgba(56, 189, 248, 0.5) !important;
+}
+
+html[data-theme="polarised"] .nav-rail,
+html[data-theme="polarised"] .theme-switcher {
+  background-color: #0d0d0d !important;
+  border-color: #3f3f46 !important;
+}
+
+html[data-theme="polarised"] .nav-active-bg,
+html[data-theme="polarised"] .theme-btn-active {
+  background-color: #ffffff !important;
+  --tw-ring-color: #ffffff !important;
+}
+
+html[data-theme="polarised"] .nav-link-active,
+html[data-theme="polarised"] .theme-btn-active {
+  color: #000000 !important;
+}
+
+html[data-theme="polarised"] textarea,
+html[data-theme="polarised"] input[type="search"],
+html[data-theme="polarised"] select {
+  background-color: #000000 !important;
+  border-color: #3f3f46 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="polarised"] .bg-emerald-50,
+html[data-theme="polarised"] .bg-emerald-50\/70 {
+  background-color: rgba(16, 185, 129, 0.18) !important;
+  border-color: rgba(52, 211, 153, 0.55) !important;
+}
+html[data-theme="polarised"] .text-emerald-700,
+html[data-theme="polarised"] .text-emerald-800,
+html[data-theme="polarised"] .text-emerald-900 {
+  color: #6ee7b7 !important;
+}
+
+html[data-theme="polarised"] .bg-rose-50,
+html[data-theme="polarised"] .bg-rose-50\/20,
+html[data-theme="polarised"] .bg-rose-50\/70,
+html[data-theme="polarised"] .bg-rose-50\/80 {
+  background-color: rgba(244, 63, 94, 0.18) !important;
+  border-color: rgba(251, 113, 133, 0.55) !important;
+}
+html[data-theme="polarised"] .text-rose-700,
+html[data-theme="polarised"] .text-rose-800,
+html[data-theme="polarised"] .text-rose-900 {
+  color: #fda4af !important;
+}
+
+html[data-theme="polarised"] .bg-amber-50,
+html[data-theme="polarised"] .bg-amber-50\/60,
+html[data-theme="polarised"] .bg-amber-50\/70 {
+  background-color: rgba(245, 158, 11, 0.16) !important;
+  border-color: rgba(251, 191, 36, 0.55) !important;
+}
+html[data-theme="polarised"] .text-amber-700,
+html[data-theme="polarised"] .text-amber-800,
+html[data-theme="polarised"] .text-amber-900 {
+  color: #fde047 !important;
+}
+
+html[data-theme="polarised"] .bg-sky-50 {
+  background-color: rgba(56, 189, 248, 0.18) !important;
+}
+html[data-theme="polarised"] .text-sky-700,
+html[data-theme="polarised"] .text-sky-800 {
+  color: #7dd3fc !important;
+}
+
+html[data-theme="polarised"] .bg-violet-50 {
+  background-color: rgba(167, 139, 250, 0.2) !important;
+}
+html[data-theme="polarised"] .text-violet-700,
+html[data-theme="polarised"] .text-violet-800 {
+  color: #ddd6fe !important;
+}
+
+html[data-theme="polarised"] .bg-slate-900 {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
